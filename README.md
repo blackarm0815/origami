@@ -14,7 +14,9 @@ cross
 
 center - 64
 
-sides - 44 73 (try 72)
+side 1 - 44
+
+side 2 - 73 (try 72)
 
 
 head
