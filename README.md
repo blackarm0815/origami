@@ -16,7 +16,7 @@ center - 64
 
 side 1 - 44
 
-side 2 - 73 (try 72)
+side 2 - 72
 
 
 head
